@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>TXT to VCF Converter</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/jszip/3.10.1/jszip.min.js"></script>
+</head>
+<body>
+
+  <h1>TXT to VCF Converter</h1>
+
+  <div class="container">
+    <!-- Input untuk mengunggah file TXT -->
+    <label for="file-input">Pilih File TXT:</label>
+    <input type="file" id="file-input" accept=".txt" multiple>
+
+    <!-- Input nama kontak global -->
+    <label for="globalContactNameInput">Nama Kontak Global (Opsional):</label>
+    <input type="text" id="globalContactNameInput" placeholder="Masukkan nama kontak global">
+
+    <!-- ✅ CHECKBOX BARU -->
+    <label style="display:flex; align-items:center; gap:10px; margin-bottom:15px;">
+      <input type="checkbox" id="useNumberAsName">
+      Gunakan nomor sebagai nama kontak
+    </label>
+
+    <!-- Tombol proses -->
+    <button id="processFilesBtn">Proses File</button>
+
+    <!-- Nama ZIP -->
+    <input type="text" id="zipFileNameInput" placeholder="Nama file ZIP (tanpa .zip)">
+
+    <!-- Tombol download ZIP -->
+    <button id="downloadZipBtn" style="display: none;">Download ZIP Semua VCF</button>
+
+    <!-- Area hasil -->
+    <div id="file-areas"></div>
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html>
